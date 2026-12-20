@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Noto+Sans+KR:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%231b2430'/%3E%3Cpath d='M18 17h28v8H26v7h17v8H26v7h20v8H18z' fill='%23c8f34d'/%3E%3C/svg%3E">
-  <link rel="stylesheet" href="style.css?v=20261024-computer-science">
+  <link rel="stylesheet" href="style.css?v=about-intro">
 </head>
 <body>
   <div class="grain"></div>
@@ -30,8 +30,14 @@
         <p class="eyebrow">DEVELOPER — UNITY CLIENT PROGRAMMER · 3 YEARS</p>
         <h1>최희지<span class="lime">.</span></h1>
         <p class="english-name">CHOI HUI JI</p>
-        <p class="lead">100 + 1을 지향하는 개발자<br><strong>최희지</strong>입니다.</p>
-        <div class="hero-actions"><a href="#about" id="aboutOpen">About Me</a><a class="ghost" href="#projects">View Projects</a><a class="ghost" href="mailto:gmlwl0408@gmail.com">gmlwl0408@gmail.com</a><a class="ghost" href="https://app.notion.com/p/Unity-Project-Portfolio-30ceacc130aa8032b78fdcb22e07f650?source=copy_link" target="_blank" rel="noreferrer">Portfolio</a></div>
+        <div class="hero-introduction">
+          <p class="lead">100 + 1을 지향하는 개발자<br><strong>최희지</strong>입니다.</p>
+          <div class="hero-about">
+            <p id="aboutHint">링크를 클릭하면 더 자세한 소개를 볼 수 있습니다.</p>
+            <a href="#about" id="aboutOpen" aria-describedby="aboutHint">About Me</a>
+          </div>
+        </div>
+        <div class="hero-actions"><a class="ghost" href="#projects">View Projects</a><a class="ghost" href="mailto:gmlwl0408@gmail.com">gmlwl0408@gmail.com</a><a class="ghost" href="https://app.notion.com/p/Unity-Project-Portfolio-30ceacc130aa8032b78fdcb22e07f650?source=copy_link" target="_blank" rel="noreferrer">Portfolio</a></div>
         <div class="hero-tags"><span>Unity</span><span>C#</span><span>C++</span></div>
       </div>
       <aside class="profile-card" aria-label="Unity Client Programmer 최희지">
@@ -115,8 +121,7 @@
         </article>
         <article class="project" id="queue-simulation">
           <div class="project-meta"><span>04 / SIMULATION ANALYSIS</span><span>2026</span></div>
-          <!-- Shared thumbnail for computer science coursework. -->
-          <div class="project-thumb computer-science-thumb"><img class="computer-science-thumbnail" src="computer-science.svg" alt="컴퓨터와 코드 심볼을 담은 Computer Science 공통 썸네일" loading="lazy" width="960" height="340"></div>
+          <div class="project-thumb"><img src="queue-simulation.webp" alt="고객이 줄을 서서 서비스 지점을 차례로 통과하는 대기행렬 일러스트" loading="lazy" width="1120" height="400"></div>
           <h2>대기행렬 시뮬레이션 분석</h2>
           <p class="project-origin">방송통신대학교 · 컴퓨터과학과</p>
           <p class="project-summary">고객의 도착과 서비스 처리에 따른 대기열과 대기시간을 분석했습니다. 제공된 C++ 프로그램을 활용해 시뮬레이션을 실행하고, 고객별 처리 과정과 대기시간을 계산해 결과를 검토했습니다.</p>

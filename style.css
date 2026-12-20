@@ -245,3 +245,32 @@ main > .intro.section-wrap { min-height:auto; padding-bottom:40px; }
   .footer-nav { justify-content:flex-start; gap:18px; }
   .footer-copyright { margin-top:12px; }
 }
+.hero-introduction {
+  display:flex;
+  align-items:center;
+  flex-wrap:wrap;
+  gap:14px 24px;
+}
+.hero-about {
+  display:grid;
+  justify-items:start;
+  gap:8px;
+}
+.hero-about p {
+  margin:0;
+  color:#9db2cd;
+  font-size:.8rem;
+}
+.hero-about a {
+  display:inline-block;
+  padding:9px 17px;
+  border-radius:23px;
+  background:var(--teal);
+  color:#071313;
+  font-size:13px;
+  font-weight:700;
+  text-decoration:none;
+}
+.hero-about a:hover { background:#f0f3f7; }
+.hero-about a:focus-visible { outline:2px solid var(--teal); outline-offset:4px; }
+
