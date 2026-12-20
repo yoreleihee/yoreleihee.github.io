@@ -246,12 +246,9 @@ main > .intro.section-wrap { min-height:auto; padding-bottom:40px; }
   .footer-copyright { margin-top:12px; }
 }
 .hero-introduction {
-  display:flex;
-  align-items:center;
-  flex-wrap:wrap;
-  gap:14px 24px;
+  display:grid;
+  gap:14px;
 }
-.hero-introduction .lead { flex:1 1 245px; }
 .hero-about {
   display:grid;
   justify-items:start;
