@@ -251,6 +251,7 @@ main > .intro.section-wrap { min-height:auto; padding-bottom:40px; }
   flex-wrap:wrap;
   gap:14px 24px;
 }
+.hero-introduction .lead { flex:1 1 245px; }
 .hero-about {
   display:grid;
   justify-items:start;
